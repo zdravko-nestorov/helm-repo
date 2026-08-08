@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  cloudacademy-webapp:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-08-08T16:30:45.224797+03:00"
+    description: A Helm chart for Kubernetes
+    digest: 5a28f1e7de5e1040282b6c435014af1b030fbc8feeeebc4f390ad7ef635e7984
+    name: cloudacademy-webapp
+    type: application
+    urls:
+    - cloudacademy-webapp-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-08-08T16:30:45.224+03:00"
